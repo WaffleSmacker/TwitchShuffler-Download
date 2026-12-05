@@ -1,0 +1,25 @@
+TwitchShuffler credits
+======================
+
+TwitchShuffler would not exist without BizHawk Shuffler 2.
+
+  BizHawk Shuffler 2 by authorblues
+  https://github.com/authorblues/bizhawk-shuffler-2
+  MIT License, Copyright (c) 2021 authorblues (full text in shuffler/LICENSE)
+
+  Everything in the shuffler/ folder except plugins/twitch-shuffler.lua is
+  authorblues' work, with a few small marked edits listed in shuffler/UPSTREAM.md.
+  The game swapping, savestates, timers and all the other plugins are theirs.
+  TwitchShuffler only decides *when* to swap based on what happens on Twitch.
+
+Also bundled inside TwitchShuffler.exe:
+
+  Python                      PSF License           https://www.python.org
+  Tcl/Tk (tkinter)            BSD-style Tcl License https://www.tcl.tk
+  requests                    Apache License 2.0    https://github.com/psf/requests
+  websockets                  BSD 3-Clause License  https://github.com/python-websockets/websockets
+  PyInstaller bootloader      GPL with bootloader exception  https://pyinstaller.org
+
+Runs with (not bundled):
+
+  BizHawk                     MIT License           https://github.com/TASEmulators/BizHawk

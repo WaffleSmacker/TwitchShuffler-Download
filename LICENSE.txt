@@ -1,0 +1,21 @@
+TwitchShuffler
+Copyright (c) 2026 WaffleSmacker. All rights reserved.
+
+TwitchShuffler.exe and the TwitchShuffler plugin (shuffler/plugins/twitch-shuffler.lua)
+are free to download and use, including on monetized streams. You may not sell,
+redistribute, modify, decompile, or republish them without permission. Link people
+to the official download page instead of re-uploading the files.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+Everything else in the shuffler/ folder is BizHawk Shuffler 2 by authorblues
+(https://github.com/authorblues/bizhawk-shuffler-2), used and redistributed under
+the MIT License. Its copyright notice and license text are in shuffler/LICENSE and
+are not changed by the terms above. See CREDITS.txt for all third-party notices.
